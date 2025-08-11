@@ -1,0 +1,10 @@
+ultralytics
+pytesseract
+pillow
+pdf2image
+opencv-python
+torch
+transformers
+huggingface_hub
+gdown
+numpy
